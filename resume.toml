@@ -231,8 +231,8 @@ who = ["T. Geoghegan", "C. Patton", "E. Rescorla", "C. Wood"]
 
 [[code]]
 what = "PQ anonymous credentials"
-link = "[vole-mole](https://github.com/cloudflareresearch/vole-mole)"
-desc = "C++ implementations of various post-quantum anonymous credentials in the VOLE-in-the-Head framework."
+link = "[vole-mole](https://github.com/Moderation-of-unLinkable-Endorsements/vole-mole-rs)"
+desc = "Post-quantum anonymous creentials in the VOLE-in-the-Head framework."
 
 [[code]]
 what = "VDAF"
